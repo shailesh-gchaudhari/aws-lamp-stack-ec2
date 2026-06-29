@@ -1,0 +1,43 @@
+# Connect to EC2
+ssh -i your-key.pem ubuntu@your-public-ip
+
+# Update packages
+sudo apt update -y
+
+# Install Apache
+sudo apt install apache2 -y
+
+# Check Apache status
+sudo systemctl status apache2
+
+# Install MySQL
+sudo apt install mysql-server -y
+
+# Secure MySQL
+sudo mysql_secure_installation
+
+# Install PHP
+sudo apt install php libapache2-mod-php php-mysql -y
+
+# Move to web root
+cd /var/www/html
+
+# Create PHP file
+sudo nano index.php
+
+# Restart Apache
+sudo systemctl restart apache2
+
+
+///Git Commands
+Initialize repo
+git init
+Add files
+git add .
+Commit
+git commit -m "Added AWS LAMP stack deployment project"
+Connect GitHub repo
+git remote add origin https://github.com/shailesh-gchaudhari/aws-lamp-stack-ec2.git
+Push to GitHub
+git branch -M main
+git push -u origin main
